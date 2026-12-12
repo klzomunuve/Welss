@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Ticket Purchase</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+    <main class="payment-container">
+        <section class="payment-card">
+            <div class="logo"><span>EVENT</span> TICKETS</div>
+            <div class="ticket-icon" aria-hidden="true">🎟️</div>
+            <h1>Event Ticket Purchase</h1>
+            <p class="description">
+                Secure payment for your event ticket. Pay using your preferred payment method.
+            </p>
+            <div class="price"><span class="currency">KES</span> <span class="amount">10</span></div>
+            <p class="secure">🔒 Secure checkout</p>
+            <button id="payButton" class="mpesa-button" type="button">▣ Lipa na M-Pesa</button>
+            <div class="separator"><span></span><p>or pay with</p><span></span></div>
+            <div class="other-payments">
+                <button class="paypal-button" type="button" disabled>PayPal</button>
+                <button class="stripe-button" type="button" disabled>Stripe</button>
+            </div>
+            <p class="footer">Payments secured by Paystack</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6fa;
+    min-height: 100vh;
+    color: #202b3c;
+}
+
+.payment-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.payment-card {
+    background: #fff;
+    width: 100%;
+    max-width: 410px;
+    padding: 35px 28px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, .08);
+}
+
+.logo {
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    color: #26364b;
+}
+
+.logo span { color: #19a779; }
+
+.ticket-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 23px;
+    margin-bottom: 12px;
+    color: #202b3c;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #788394;
+    margin-bottom: 23px;
+}
+
+.price {
+    margin-bottom: 12px;
+    color: #20a779;
+    font-weight: bold;
+}
+
+.currency {
+    font-size: 17px;
+    vertical-align: middle;
+}
+
+.amount { font-size: 36px; }
+
+.secure {
+    color: #87919e;
+    font-size: 12px;
+    margin-bottom: 23px;
+}
+
+.mpesa-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    background: #20b486;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.mpesa-button:hover {
+    background: #15966d;
+    transform: translateY(-2px);
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 23px 0;
+}
+
+.separator span {
+    flex: 1;
+    height: 1px;
+    background: #e5e8ed;
+}
+
+.separator p {
+    color: #929ba7;
+    font-size: 12px;
+}
+
+.other-payments { display: flex; gap: 12px; }
+
+.other-payments button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-weight: bold;
+    cursor: not-allowed;
+    opacity: .75;
+}
+
+.paypal-button { background: #123c75; }
+.stripe-button { background: #6254e7; }
+
+.footer {
+    margin-top: 25px;
+    font-size: 11px;
+    color: #a0a8b3;
+}
+
+@media (max-width: 480px) {
+    .payment-container { padding: 15px; }
+    .payment-card { padding: 30px 22px; }
+    h1 { font-size: 21px; }
+}
